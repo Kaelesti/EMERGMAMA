@@ -1,0 +1,19 @@
+{
+  "name": "Asistencia Nancy • Plan Hogar",
+  "short_name": "Asistencia Nancy",
+  "description": "Acceso rápido a emergencias médicas, agendamiento y contactos familiares.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

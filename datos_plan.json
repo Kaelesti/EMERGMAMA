@@ -1,0 +1,207 @@
+{
+  "saludo_principal": {
+    "titulo": "Hola Nancy",
+    "subtitulo": "¿Qué necesitas hacer ahora?"
+  },
+  "menu_principal": [
+    {
+      "id": "ambulancia",
+      "titulo": "Necesito una ambulancia",
+      "subtitulo": "Emergencia o urgencia médica 24/7",
+      "destino": "pantalla_ambulancia",
+      "estilo": "urgencia"
+    },
+    {
+      "id": "agendar",
+      "titulo": "Necesito agendar",
+      "subtitulo": "Médico, kinesiología, exámenes y más",
+      "destino": "pantalla_agendar",
+      "estilo": "agendamiento"
+    },
+    {
+      "id": "omt",
+      "titulo": "Orientación médica telefónica",
+      "subtitulo": "Consultas y síntomas menores 24/7",
+      "destino": "pantalla_omt",
+      "estilo": "omt"
+    },
+    {
+      "id": "familia",
+      "titulo": "Contactar a mi familia",
+      "subtitulo": "Llamada rápida a Pepe viejo, Pepe chico o Marcelo",
+      "destino": "pantalla_familia",
+      "estilo": "familia"
+    },
+    {
+      "id": "consulta_no_medica",
+      "titulo": "Consulta no médica",
+      "subtitulo": "Dudas del plan, soporte y WhatsApp",
+      "destino": "pantalla_consulta_no_medica",
+      "estilo": "soporte"
+    }
+  ],
+  "pantalla_ambulancia": {
+    "titulo": "Necesito una ambulancia",
+    "nota": "Toca un número para abrir el marcador telefónico y luego presiona llamar.",
+    "numeros": [
+      {
+        "etiqueta": "Central Médica • Línea principal",
+        "mostrar": "800 800 911",
+        "tel": "tel:800800911"
+      },
+      {
+        "etiqueta": "Central Médica • Alternativo 1",
+        "mostrar": "22 6310 911",
+        "tel": "tel:226310911"
+      },
+      {
+        "etiqueta": "Central Médica • Alternativo 2",
+        "mostrar": "442028911",
+        "tel": "tel:442028911"
+      }
+    ]
+  },
+  "pantalla_omt": {
+    "titulo": "Orientación médica telefónica",
+    "nota": "Un médico responde 24/7 para consultas menores. Ten a mano tus datos y síntomas.",
+    "numeros": [
+      {
+        "etiqueta": "Central Médica • Línea principal",
+        "mostrar": "800 800 911",
+        "tel": "tel:800800911"
+      },
+      {
+        "etiqueta": "Central Médica • Alternativo 1",
+        "mostrar": "22 6310 911",
+        "tel": "tel:226310911"
+      },
+      {
+        "etiqueta": "Central Médica • Alternativo 2",
+        "mostrar": "442028911",
+        "tel": "tel:442028911"
+      }
+    ]
+  },
+  "pantalla_familia": {
+    "titulo": "Contactar a mi familia",
+    "nota": "Toca un contacto para abrir el marcador telefónico.",
+    "contactos": [
+      {
+        "id": "pepe_viejo",
+        "nombre": "Pepe viejo",
+        "referencia": "Papá",
+        "mostrar": "+56 9 9948 4923",
+        "tel": "tel:+56999484923"
+      },
+      {
+        "id": "pepe_chico",
+        "nombre": "Pepe chico",
+        "referencia": "José",
+        "mostrar": "+56 9 8692 6542",
+        "tel": "tel:+56986926542"
+      },
+      {
+        "id": "marcelo",
+        "nombre": "Marcelo",
+        "referencia": "Hermano",
+        "mostrar": "+56 9 8881 0733",
+        "tel": "tel:+56988810733"
+      }
+    ]
+  },
+  "pantalla_agendar": {
+    "titulo": "Necesito agendar",
+    "telefono_agendamiento": {
+      "etiqueta": "Llamar para agendar (marcar opción 1)",
+      "mostrar": "22 6310 863",
+      "tel": "tel:226310863",
+      "horario": "Lun–Mar 9:00 a 18:00 hrs • Mié–Vie 9:00 a 17:00 hrs"
+    },
+    "servicios": [
+      {
+        "id": "telemedicina",
+        "nombre": "Telemedicina",
+        "resumen": "Consulta médica virtual en Medicina General, Nutrición y Pediatría.",
+        "cupo_copago": "4 atenciones mensuales • Copago $0",
+        "subservicios": []
+      },
+      {
+        "id": "medico_domicilio",
+        "nombre": "Médico a domicilio",
+        "resumen": "Atención médica general presencial y programada en el hogar.",
+        "cupo_copago": "3 atenciones al año • Copago $0",
+        "subservicios": []
+      },
+      {
+        "id": "kinesiologo_domicilio",
+        "nombre": "Kinesiólogo a domicilio",
+        "resumen": "Atención kinésica a domicilio. Toca para ver respiratoria y motora.",
+        "cupo_copago": "Ver detalle según tipo",
+        "subservicios": [
+          {
+            "id": "kinesiologia_respiratoria",
+            "nombre": "Kinesiología respiratoria",
+            "resumen": "Control y alivio de síntomas y complicaciones respiratorias.",
+            "cupo_copago": "2 servicios al año (máx. 3 sesiones c/u) • Copago $0 • Excluye preexistencias"
+          },
+          {
+            "id": "kinesiologia_motora",
+            "nombre": "Kinesiología motora",
+            "resumen": "Recuperación de movimiento tras lesión o accidente traumático.",
+            "cupo_copago": "1 servicio al año (máx. 5 sesiones) • Copago $0 • Requiere orden médica y excluye preexistencias"
+          }
+        ]
+      },
+      {
+        "id": "psicologo",
+        "nombre": "Psicólogo",
+        "resumen": "Asistencia psicológica por telemedicina ante situaciones traumáticas.",
+        "cupo_copago": "4 servicios al año (máx. 45 min c/u) • Copago $0",
+        "subservicios": []
+      },
+      {
+        "id": "toma_muestras",
+        "nombre": "Toma de muestras / exámenes",
+        "resumen": "Perfil bioquímico, lipídico, hemograma, antígeno prostático, Hb glicosilada, insulinemia y orina completa.",
+        "cupo_copago": "4 atenciones al año • Copago $0 • Requiere orden médica",
+        "subservicios": []
+      },
+      {
+        "id": "farmacia_online",
+        "nombre": "Farmacia online",
+        "resumen": "Fármacos por recetas emitidas en telemedicina (no incluye recetas retenidas).",
+        "cupo_copago": "Ilimitado según condiciones del plan",
+        "subservicios": []
+      }
+    ]
+  },
+  "pantalla_consulta_no_medica": {
+    "titulo": "Consulta no médica",
+    "nota": "Dudas administrativas, información del plan y soporte.",
+    "canales": [
+      {
+        "id": "call_center",
+        "tipo": "telefono",
+        "etiqueta": "Servicio al Cliente",
+        "mostrar": "600 6310 310",
+        "tel": "tel:6006310310",
+        "detalle": "Lun–Mar 9:00 a 18:00 hrs • Mié–Vie 9:00 a 17:00 hrs"
+      },
+      {
+        "id": "whatsapp_soporte",
+        "tipo": "whatsapp",
+        "etiqueta": "WhatsApp Call Center",
+        "mostrar": "+56 9 9419 5418",
+        "url": "https://wa.me/56994195418",
+        "detalle": "Abrir chat de soporte en WhatsApp"
+      },
+      {
+        "id": "canales_digitales",
+        "tipo": "info",
+        "etiqueta": "Correo y portales web",
+        "mostrar": "contacto@help.cl",
+        "detalle": "Portales: www.miportal.help.cl / helpasistencias.cl"
+      }
+    ]
+  }
+}
